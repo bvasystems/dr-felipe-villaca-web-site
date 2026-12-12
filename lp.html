@@ -1358,6 +1358,26 @@
     }
 
     @media(max-width:720px) {
+      .btn {
+        white-space: normal;
+        text-align: center;
+        line-height: 1.4
+      }
+
+      .result-card .meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .35rem
+      }
+
+      .result-card .meta span {
+        white-space: normal
+      }
+
+      .split-photo::after {
+        inset: 10px -10px -10px 10px
+      }
+
       .hero-grid {
         grid-template-columns: 1fr;
         padding-top: 2.2rem
@@ -1380,7 +1400,7 @@
 
       .split,
       .form-grid {
-        grid-template-columns: 1fr
+        grid-template-columns: minmax(0, 1fr)
       }
 
       .split-photo {
